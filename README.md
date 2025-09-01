@@ -1,0 +1,1 @@
+# 10-sinif-cografya-tam-anlatim-kitabi-2025
